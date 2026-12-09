@@ -1,10 +1,40 @@
+import {
+  isQuoteContact,
+  isQuoteShareLink,
+} from "./assets/quote-validation.mjs";
+
 (() => {
   const form = document.getElementById("quote-form");
   const error = document.getElementById("form-error");
   const success = document.getElementById("form-success");
   const submitButton = form.querySelector("button[type='submit']");
   const defaultButtonText = submitButton.textContent.trim();
-  const trackedFields = form.querySelectorAll("input, select, textarea");
+  const fields = [
+    form.elements.details,
+    form.elements.shareLink,
+    form.elements.contact,
+  ];
+  const messages = {
+    details: "Describe what you need in a few words.",
+    shareLink: "Paste a full web link or leave this blank.",
+    contact:
+      "Enter an email like name@example.com or a phone number with area code.",
+  };
+  let previousPayload;
+
+  function showFieldError(field, message = "") {
+    const note = document.getElementById(field.name + "-error");
+    note.textContent = message;
+    note.hidden = !message;
+    if (message) field.setAttribute("aria-invalid", "true");
+    else field.removeAttribute("aria-invalid");
+  }
+
+  function focusInvalidField(field) {
+    const disclosure = field.closest("details");
+    if (disclosure) disclosure.open = true;
+    field.focus();
+  }
   let formStarted = false;
 
   const track = (name, data = {}) => {
@@ -32,18 +62,14 @@
     })
     .filter(Boolean);
 
-  trackedFields.forEach((field) => {
-    field.addEventListener(
-      "input",
-      () => {
-        field.removeAttribute("aria-invalid");
-        if (!formStarted) {
-          formStarted = true;
-          track("quote_form_start", { route: "/quote" });
-        }
-      },
-      { once: true },
-    );
+  fields.forEach((field) => {
+    field.addEventListener("input", () => {
+      showFieldError(field);
+      if (!formStarted) {
+        formStarted = true;
+        track("quote_form_start", { route: "/quote" });
+      }
+    });
   });
 
   document.querySelectorAll(".js-track-phone").forEach((link) => {
@@ -55,57 +81,76 @@
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
-    const requiredFields = Array.from(form.querySelectorAll("[required]"));
-    const invalidFields = requiredFields.filter((field) => !field.value.trim());
+    if (submitButton.disabled) return;
+    error.hidden = true;
+    success.hidden = true;
 
-    requiredFields.forEach((field) => {
-      field.toggleAttribute("aria-invalid", !field.value.trim());
+    const data = new FormData(form);
+    const payload = {
+      contact: data.get("contact").trim(),
+      details: data.get("details").trim(),
+      shareLink: data.get("shareLink").trim(),
+      companyWebsite: data.get("companyWebsite"),
+      campaign: campaignDetails,
+    };
+    const invalid = {
+      details: !payload.details,
+      shareLink:
+        payload.shareLink.length > 2048 || !isQuoteShareLink(payload.shareLink),
+      contact: !isQuoteContact(payload.contact),
+    };
+    fields.forEach((field) => {
+      showFieldError(field, invalid[field.name] ? messages[field.name] : "");
     });
-
-    if (invalidFields.length > 0) {
+    const firstInvalid = fields.find((field) => invalid[field.name]);
+    if (firstInvalid) {
       error.textContent =
-        "Please complete the highlighted fields so I can review your request.";
+        "Check the message next to each field before sending.";
       error.hidden = false;
-      invalidFields[0].focus();
-      track("quote_form_error", {
-        route: "/quote",
-        reason: "missing_required",
-      });
-      window.logger.info("quote_validation_failed", {
-        missing_field_count: invalidFields.length,
-      });
+      focusInvalidField(firstInvalid);
+      track("quote_form_error", { route: "/quote", reason: "invalid_fields" });
       return;
     }
 
-    error.hidden = true;
-    success.hidden = true;
-    const data = new FormData(form);
-    const requestId =
-      form.dataset.requestId ||
-      (globalThis.crypto?.randomUUID?.() ??
-        `${Date.now()}-${Math.random().toString(36).slice(2)}`);
-    form.dataset.requestId = requestId;
+    const serialized = JSON.stringify(payload);
+    if (serialized !== previousPayload) {
+      form.dataset.requestId =
+        globalThis.crypto?.randomUUID?.() ??
+        Date.now() + "-" + Math.random().toString(36).slice(2);
+      previousPayload = serialized;
+    }
+    const requestId = form.dataset.requestId;
 
     track("quote_form_submit", {
       route: "/quote",
     });
 
     submitButton.disabled = true;
+    fields.forEach((field) => {
+      field.readOnly = true;
+    });
     submitButton.textContent = "Sending…";
 
     try {
       const response = await fetch("/api/quote", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          requestId,
-          contact: data.get("contact"),
-          details: data.get("details"),
-          companyWebsite: data.get("companyWebsite"),
-          campaign: campaignDetails,
-        }),
+        body: JSON.stringify({ requestId, ...payload }),
       });
 
+      if (response.status === 400) {
+        const { field: name } = await response.json();
+        const field = fields.find((input) => input.name === name);
+        if (field) {
+          showFieldError(field, messages[name]);
+          focusInvalidField(field);
+          track("quote_form_error", {
+            route: "/quote",
+            reason: "invalid_fields",
+          });
+          return;
+        }
+      }
       if (!response.ok)
         throw new Error(`Quote API returned ${response.status}`);
 
@@ -115,9 +160,10 @@
       track("quote_form_success", { route: "/quote" });
       form.reset();
       delete form.dataset.requestId;
+      previousPayload = undefined;
       formStarted = false;
       success.textContent =
-        "Your note is on its way. I’ll review it and follow up with you soon.";
+        "Thanks for the details. I’ll reply with pricing and timing or ask for anything else I need.";
       success.hidden = false;
       success.focus();
     } catch (submissionError) {
@@ -131,6 +177,9 @@
       error.hidden = false;
       error.focus();
     } finally {
+      fields.forEach((field) => {
+        field.readOnly = false;
+      });
       submitButton.disabled = false;
       submitButton.textContent = defaultButtonText;
     }

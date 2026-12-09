@@ -51,8 +51,8 @@
       as="font"
       type="font/woff2"
       crossorigin />
-    <link rel="stylesheet" href="../styles.css?v=20261115-workshop-cta" />
-    <link rel="stylesheet" href="../quote.css?v=20261115-workshop-header" />
+    <link rel="stylesheet" href="../styles.css?v=20261209-quote-flow" />
+    <link rel="stylesheet" href="../quote.css?v=20261209-quote-flow" />
     <script src="/logger.js?v=20260719"></script>
 
     <!-- Vercel Web Analytics -->
@@ -109,24 +109,17 @@
     <main id="main-content" class="quote-main">
       <section class="quote-intro" aria-labelledby="quote-heading">
         <p class="eyebrow">Free project review · Rhode Island</p>
-        <h1 id="quote-heading">Have a part, problem, or idea?</h1>
+        <h1 id="quote-heading">Request a free quote</h1>
         <p class="quote-lede">
-          Tell me what you are trying to make, replace, or fix. I’ll review it
-          personally and let you know whether 3D printing is a good fit.
+          I’m Adam. I’ll check whether I can print your part, then reply with
+          pricing and timing or ask for any details I need.
         </p>
       </section>
 
-      <section class="campaign-form-card" aria-labelledby="form-heading">
-        <div class="form-heading">
-          <p class="eyebrow">Start a conversation</p>
-          <h2 id="form-heading">Tell me a little about it.</h2>
-          <p>
-            You do not need a model or technical know-how. A plain description
-            is enough to start.
-          </p>
-        </div>
-
-        <form id="quote-form" novalidate>
+      <section
+        class="campaign-form-card"
+        aria-label="Project details and contact">
+        <form id="quote-form" method="post" action="/api/quote" novalidate>
           <div class="form-honeypot" aria-hidden="true">
             <label for="company-website">Company website</label>
             <input
@@ -137,28 +130,51 @@
               autocomplete="off" />
           </div>
           <div class="field">
-            <label for="details">
-              What are you trying to make, replace, or fix?
-            </label>
+            <label for="details">What do you need made or fixed?</label>
             <textarea
               id="details"
               name="details"
-              rows="5"
+              rows="3"
+              aria-describedby="details-hint details-error"
               maxlength="1500"
               required
-              placeholder="For example: “The plastic clip on my vacuum broke and I need a replacement.”"></textarea>
+              placeholder="The clip on my vacuum broke. I need one replacement."></textarea>
+            <small id="details-hint">
+              Add the size, quantity or deadline if you know them.
+            </small>
+            <p class="field-error" id="details-error" hidden></p>
           </div>
 
+          <details class="quote-attachment">
+            <summary>Add a photo or model link (optional)</summary>
+            <div class="field">
+              <label for="share-link">Share link</label>
+              <input
+                id="share-link"
+                name="shareLink"
+                type="url"
+                maxlength="2048"
+                aria-describedby="share-link-hint shareLink-error" />
+              <small id="share-link-hint">
+                Link to a photo, sketch, STL, 3MF or OBJ I can open. You can
+                also send a file after I reply.
+              </small>
+              <p class="field-error" id="shareLink-error" hidden></p>
+            </div>
+          </details>
+
           <div class="field">
-            <label for="contact">Email or phone</label>
+            <label for="contact">Your email or phone number</label>
             <input
               id="contact"
               name="contact"
               type="text"
               maxlength="160"
               required
-              aria-describedby="contact-hint" />
-            <small id="contact-hint">Whichever is easiest for a reply.</small>
+              autocapitalize="none"
+              spellcheck="false"
+              aria-describedby="contact-error" />
+            <p class="field-error" id="contact-error" hidden></p>
           </div>
 
           <div
@@ -175,11 +191,10 @@
             hidden></div>
 
           <button class="button primary full quote-submit" type="submit">
-            Get free printability advice
+            Send quote request
           </button>
           <p class="form-note">
-            I’ll reply so you can share a photo, measurements, or anything else
-            that helps. A finished 3D file is not expected.
+            The review is free. You approve the price and timing before I print.
           </p>
           <p class="form-note privacy-note">
             Your details are used only to review and respond to your inquiry.
@@ -232,6 +247,6 @@
       <a href="../">View services and recent work</a>
     </footer>
 
-    <script src="../quote.js?v=20260719-resend"></script>
+    <script type="module" src="../quote.js?v=20261209-quote-flow"></script>
   </body>
 </html>

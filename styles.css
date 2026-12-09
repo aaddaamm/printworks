@@ -417,6 +417,22 @@ h3 {
   margin-top: 28px;
 }
 
+.hero-price {
+  margin: 12px 0 0;
+  color: #d0dae1;
+  font-size: 0.9rem;
+}
+
+.hero-price a {
+  color: #f1f6f8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-price a:hover {
+  color: #86e2eb;
+}
+
 .home-page .eyebrow {
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1154,20 +1170,21 @@ tr:last-child td {
 
   .nav {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     gap: 0 12px;
     padding-top: 3px;
   }
 
   .nav .logo {
-    width: 158px;
+    width: min(100%, 158px);
   }
 
   .nav-cta {
     grid-column: 2;
     grid-row: 1;
     min-height: 40px;
-    padding-inline: 12px;
+    padding-inline: 10px;
+    font-size: 0.875rem;
   }
 
   .nav-links {

@@ -200,8 +200,28 @@
 }
 
 .field textarea {
-  min-height: 126px;
+  min-height: 104px;
   resize: vertical;
+}
+
+.quote-attachment {
+  margin-bottom: 18px;
+}
+
+.quote-attachment summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.quote-attachment .field {
+  margin: 10px 0 0;
+}
+
+.field-error {
+  margin: 5px 0 0;
+  color: #a32816;
+  font-size: 0.875rem;
 }
 
 .field input:focus,
@@ -362,11 +382,12 @@
   }
 
   .quote-main {
-    padding: 44px 0 56px;
+    gap: 20px;
+    padding: 28px 0 48px;
   }
 
   .quote-intro h1 {
-    font-size: clamp(2.35rem, 10vw, 3.5rem);
+    font-size: clamp(2rem, 8.5vw, 3.5rem);
   }
 
   .field-row {

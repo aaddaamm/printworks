@@ -2,6 +2,15 @@
   window.logger.info("page_ready", { route: "/" });
   document.getElementById("year").textContent = new Date().getFullYear();
 
+  document.querySelectorAll("[data-quote-placement]").forEach((link) => {
+    link.addEventListener("click", () => {
+      window.va?.("event", {
+        name: "homepage_quote_click",
+        data: { placement: link.dataset.quotePlacement },
+      });
+    });
+  });
+
   document.querySelectorAll(".js-email-link").forEach((link) => {
     const address = `${link.dataset.user}@${link.dataset.domain}`;
     const subject = link.dataset.subject

@@ -1,4 +1,8 @@
 import { Resend } from "resend";
+import {
+  isQuoteContact,
+  isQuoteShareLink,
+} from "../assets/quote-validation.mjs";
 
 const text = (value, maximum) =>
   typeof value === "string" ? value.trim().slice(0, maximum) : "";
@@ -41,6 +45,7 @@ export async function POST(request) {
   const requestId = text(body.requestId, 100);
   const contact = text(body.contact, 160);
   const details = text(body.details, 1500);
+  const shareLink = text(body.shareLink, 2049);
   const campaign = Array.isArray(body.campaign)
     ? body.campaign
         .slice(0, 5)
@@ -70,6 +75,14 @@ export async function POST(request) {
     );
   }
 
+  if (!isQuoteContact(contact)) {
+    return json({ field: "contact" }, 400);
+  }
+
+  if (shareLink.length > 2048 || !isQuoteShareLink(shareLink)) {
+    return json({ field: "shareLink" }, 400);
+  }
+
   const { RESEND_API_KEY, QUOTE_FROM_EMAIL, QUOTE_TO_EMAIL } = process.env;
   if (!RESEND_API_KEY || !QUOTE_FROM_EMAIL) {
     log("error", "configuration_error", {
@@ -89,6 +102,7 @@ export async function POST(request) {
     details,
   ];
 
+  if (shareLink) lines.push("", `Photo or model link: ${shareLink}`);
   if (campaign.length) lines.push("", "Campaign reference:", ...campaign);
 
   const replyTo = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)
