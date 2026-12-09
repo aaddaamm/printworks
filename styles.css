@@ -599,22 +599,11 @@ h3 {
 }
 
 .split,
-.quote,
-.neighbor-callout {
+.quote {
   display: grid;
   grid-template-columns: 0.8fr 1fr;
   gap: 40px;
   align-items: start;
-}
-
-.neighbor-callout {
-  padding: 42px;
-  border: 1px solid var(--neon-line);
-  border-radius: var(--radius-panel);
-  background:
-    linear-gradient(135deg, rgba(34, 211, 238, 0.1), rgba(7, 59, 120, 0.12)),
-    var(--surface-card);
-  box-shadow: var(--neon-shadow);
 }
 
 .steps {
@@ -717,13 +706,9 @@ h3 {
   border-top: 1px solid var(--line);
 }
 
-.pricing-grid,
-.trust-cards {
-  grid-template-columns: repeat(3, 1fr);
-}
-
 .pricing-grid {
   display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 
@@ -1083,11 +1068,6 @@ tr:last-child td {
   font-size: 0.92rem;
 }
 
-.disclaimer {
-  padding-top: 14px;
-  border-top: 1px solid var(--line);
-}
-
 .site-footer {
   padding-block: 36px 24px;
   background: var(--brand-midnight);
@@ -1135,8 +1115,7 @@ tr:last-child td {
 @media (max-width: 860px) {
   .split,
   .quote,
-  .faq,
-  .neighbor-callout {
+  .faq {
     grid-template-columns: 1fr;
     gap: 22px;
   }
@@ -1271,8 +1250,7 @@ tr:last-child td {
   }
 
   .cards,
-  .pricing-grid,
-  .trust-cards {
+  .pricing-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1298,8 +1276,7 @@ tr:last-child td {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .quote,
-  .neighbor-callout {
+  .quote {
     padding: 24px;
   }
 
