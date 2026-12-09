@@ -662,7 +662,7 @@ h3 {
 
 .service-details {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(220px, 0.75fr));
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   gap: 24px;
   margin-top: 24px;
   padding: 24px;
@@ -1157,10 +1157,6 @@ tr:last-child td {
   .service-details {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .service-details > :first-child {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (max-width: 700px) {
@@ -1420,4 +1416,63 @@ tr:last-child td {
     opacity: 1;
     transform: none;
   }
+}
+
+.service-intro {
+  max-width: 72ch;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.service-intro h1 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+}
+
+.service-intro .button,
+.service-page .split .button {
+  margin-top: 14px;
+}
+
+.service-price {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.service-example figure {
+  margin: 0;
+}
+
+.service-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-card);
+}
+
+.service-example figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.service-link,
+.hero-visual figcaption a,
+.service-page .site-footer a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.service-link:hover,
+.hero-visual figcaption a:hover {
+  color: var(--accent);
+}
+
+.material-guide {
+  margin: 0 0 12px;
+  padding-left: 18px;
+}
+
+.material-guide li + li {
+  margin-top: 5px;
 }

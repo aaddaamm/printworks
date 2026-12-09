@@ -7,6 +7,9 @@
 - [Gallery](https://robinsonprintworks.com/#gallery) — Examples of replacement parts, mounts, models, gifts, fidgets, and functional prints.
 - [Quote request](https://robinsonprintworks.com/quote) — Instructions for sending a photo, sketch, dimensions, material preference, quantity, and timing for free printability advice.
 
+- [Replacement parts](https://robinsonprintworks.com/replacement-parts) — What to send for a replacement and an installed nozzle example.
+- [Print your file](https://robinsonprintworks.com/print-your-file) — STL, 3MF, and OBJ quote instructions.
+
 ## Services
 - Custom 3D printing in Rhode Island
 - Replacement part printing

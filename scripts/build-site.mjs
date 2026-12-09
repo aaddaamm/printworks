@@ -8,6 +8,8 @@ const checkOnly = process.argv.includes("--check");
 const pages = [
   ["index.template.html", "index.html"],
   ["quote.template.html", "quote/index.html"],
+  ["replacement-parts.template.html", "replacement-parts/index.html"],
+  ["print-your-file.template.html", "print-your-file/index.html"],
 ];
 
 function render(file, ancestry = []) {

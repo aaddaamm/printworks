@@ -24,3 +24,32 @@ export function isQuoteShareLink(value) {
     return false;
   }
 }
+
+export const QUOTE_FILE_LIMIT = 4_000_000;
+const quoteFileTypes = new Set([
+  "jpg",
+  "jpeg",
+  "png",
+  "heic",
+  "stl",
+  "3mf",
+  "obj",
+]);
+
+export function quoteFileExtension(filename) {
+  return filename.toLowerCase().split(".").pop();
+}
+
+export function quoteFileError(file) {
+  if (file.size > QUOTE_FILE_LIMIT) {
+    return "Choose a file up to 4 MB or add a share link below.";
+  }
+  if (
+    !file.size ||
+    !file.name.includes(".") ||
+    !quoteFileTypes.has(quoteFileExtension(file.name))
+  ) {
+    return "Choose a nonempty JPG, PNG, HEIC, STL, 3MF or OBJ file.";
+  }
+  return "";
+}

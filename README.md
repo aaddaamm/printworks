@@ -4,7 +4,7 @@ A simple one-page website for a personal 3D printing service.
 
 ## Page templates
 
-Edit the source under `site/` for changes to the homepage and quote page.
+Edit the source under `site/` for changes to the homepage, quote page, and service pages.
 
 - `site/components/home/` contains each homepage section.
 - `site/index.template.html` defines the homepage layout.
@@ -12,9 +12,7 @@ Edit the source under `site/` for changes to the homepage and quote page.
 - `site/components/head-assets.html` and `browser-scripts.html` hold the
   shared icon links, font preload, browser logger, and analytics setup.
 
-Run `npm run build` after editing a template or component. Commit the generated
-`index.html` and `quote/index.html` when they change. `npm run build:check`
-verifies both files are current.
+Run `npm run build` after editing a template or component. Commit the generated HTML when it changes. `npm run build:check` verifies all generated pages are current.
 
 ## Preview locally
 
@@ -55,6 +53,8 @@ look like personal information or credentials are redacted automatically.
 The quote form posts to the Vercel Function at `/api/quote`, which sends the
 request through Resend. Configure `RESEND_API_KEY`, `QUOTE_FROM_EMAIL`, and
 optionally `QUOTE_TO_EMAIL` in Vercel using `.env.example` as a reference.
+
+The form accepts one optional JPG, PNG, HEIC, STL, 3MF, or OBJ attachment up to 4 MB. Resend includes it in the inquiry email. Larger files can use a share link. The upload throttle is per Vercel function instance. For a shared production limit, configure a Vercel WAF rate limit for POST requests to `/api/quote`.
 
 The send endpoint logs an `email_accepted` or failure event without logging the
 customer's personal information. To record final delivery events, create a Resend

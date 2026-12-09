@@ -412,3 +412,23 @@
     transition: none;
   }
 }
+
+.field input[type="file"] {
+  font-size: 0.875rem;
+}
+
+.remove-attachment {
+  margin-top: 8px;
+  padding: 4px 6px;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.remove-attachment:focus-visible {
+  outline: 2px solid var(--accent);
+}

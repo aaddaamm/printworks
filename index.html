@@ -66,7 +66,7 @@
       as="font"
       type="font/woff2"
       crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261209-quote-flow" />
+    <link rel="stylesheet" href="styles.css?v=20261209-service-pages" />
     <script src="/logger.js?v=20260719"></script>
 
     <!-- Vercel Web Analytics -->
@@ -327,7 +327,8 @@
               height="859"
               fetchpriority="high" />
             <figcaption>
-              Replacement nozzle fitted to the original vacuum.
+              Replacement nozzle printed from an existing model.
+              <a href="/replacement-parts">See how to request a replacement</a>
             </figcaption>
           </figure>
         </div>
@@ -356,6 +357,37 @@
             Shipping by request
           </li>
         </ul>
+      </section>
+
+      <section class="section pricing" aria-labelledby="pricing-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Pricing guidance</p>
+          <h2 id="pricing-heading">What it usually costs.</h2>
+          <p>
+            First look is free. These ranges help you decide if it’s worth
+            quoting.
+          </p>
+        </div>
+        <div class="pricing-grid">
+          <article class="card price-card">
+            <h3>Small simple prints</h3>
+            <p class="price-range">Often $10–$25</p>
+            <p>Clips, brackets, organizers, toys, and small fixes.</p>
+          </article>
+          <article class="card price-card">
+            <h3>Medium functional parts</h3>
+            <p class="price-range">Often $25–$60</p>
+            <p>Mounts, adapters, replacement parts, and multi-hour prints.</p>
+          </article>
+          <article class="card price-card">
+            <h3>Larger or custom jobs</h3>
+            <p class="price-range">Quoted after review</p>
+            <p>Large models, design help, batches, or special materials.</p>
+          </article>
+        </div>
+        <a class="button primary" href="/quote" data-quote-placement="pricing">
+          Request a free quote
+        </a>
       </section>
 
       <section
@@ -446,7 +478,9 @@
                   loading="lazy" />
                 <span class="gallery-open-label" aria-hidden="true">View</span>
               </button>
-              <figcaption>Replacement vacuum nozzle</figcaption>
+              <figcaption>
+                Replacement vacuum nozzle printed from an existing model
+              </figcaption>
             </figure>
             <figure class="gallery-item">
               <button
@@ -547,74 +581,6 @@
         </div>
       </section>
 
-      <section id="services" class="section">
-        <div class="section-heading">
-          <h2>What I print</h2>
-        </div>
-        <div class="cards service-cards">
-          <article class="card">
-            <h3>Prototypes</h3>
-            <p>Check fit and shape before you commit to a final version.</p>
-          </article>
-          <article class="card">
-            <h3>Replacement parts</h3>
-            <p>
-              Knobs, clips, brackets, mounts, adapters, and odd little parts.
-            </p>
-          </article>
-          <article class="card">
-            <h3>Models &amp; gifts</h3>
-            <p>Decor, tabletop pieces, small gifts, and display parts.</p>
-          </article>
-          <article class="card">
-            <h3>Ideas that need a solution</h3>
-            <p>
-              Tell me what you need the part to do, and we’ll figure out whether
-              it can be made.
-            </p>
-          </article>
-          <article class="card">
-            <h3>Small batches</h3>
-            <p>A few copies of the same useful thing.</p>
-          </article>
-          <article class="card">
-            <h3>On-site fit checks</h3>
-            <p>
-              For Rhode Island projects where measurements or fit need a look in
-              person.
-            </p>
-          </article>
-        </div>
-        <div class="service-details">
-          <div>
-            <h3>Materials &amp; finishing</h3>
-            <ul class="pill-list">
-              <li>PLA</li>
-              <li>PETG</li>
-              <li>TPU</li>
-              <li>ABS / ASA by request</li>
-              <li>Multiple colors</li>
-              <li>Basic cleanup</li>
-            </ul>
-          </div>
-          <div class="pickup-note">
-            <h3>Pickup &amp; shipping</h3>
-            <p>
-              Local pickup is available around Providence, Warwick, Cranston,
-              and nearby Rhode Island communities. Small orders can ship by
-              request.
-            </p>
-          </div>
-          <div class="pickup-note">
-            <h3>Site visits</h3>
-            <p>
-              For custom parts that need a closer look, I can discuss an on-site
-              measurement and fit review. Visits are quoted before scheduling.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <section id="process" class="section split">
         <div>
           <h2>How it works</h2>
@@ -645,35 +611,89 @@
         </ol>
       </section>
 
-      <section class="section pricing" aria-labelledby="pricing-heading">
+      <section id="services" class="section">
         <div class="section-heading">
-          <p class="eyebrow">Pricing guidance</p>
-          <h2 id="pricing-heading">What it usually costs.</h2>
-          <p>
-            First look is free. These ranges help you decide if it’s worth
-            quoting.
-          </p>
+          <h2>What I print</h2>
         </div>
-        <div class="pricing-grid">
-          <article class="card price-card">
-            <h3>Small simple prints</h3>
-            <p class="price-range">Often $10–$25</p>
-            <p>Clips, brackets, organizers, toys, and small fixes.</p>
+        <div class="cards service-cards">
+          <article class="card">
+            <h3>Prototypes</h3>
+            <p>Check fit and shape before you commit to a final version.</p>
+            <a class="service-link" href="/print-your-file">
+              Print a prototype from your file
+            </a>
           </article>
-          <article class="card price-card">
-            <h3>Medium functional parts</h3>
-            <p class="price-range">Often $25–$60</p>
-            <p>Mounts, adapters, replacement parts, and multi-hour prints.</p>
+          <article class="card">
+            <h3>Replacement parts</h3>
+            <p>
+              Knobs, clips, brackets, mounts, adapters, and odd little parts.
+            </p>
+            <a class="service-link" href="/replacement-parts">
+              See what to send for a replacement
+            </a>
           </article>
-          <article class="card price-card">
-            <h3>Larger or custom jobs</h3>
-            <p class="price-range">Quoted after review</p>
-            <p>Large models, design help, batches, or special materials.</p>
+          <article class="card">
+            <h3>Models &amp; gifts</h3>
+            <p>Decor, tabletop pieces, small gifts, and display parts.</p>
+          </article>
+          <article class="card">
+            <h3>Ideas that need a solution</h3>
+            <p>
+              Tell me what you need the part to do, and we’ll figure out whether
+              it can be made.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Small batches</h3>
+            <p>
+              A few copies of the same useful thing. Ask about checking one
+              sample before the full batch.
+            </p>
+          </article>
+          <article class="card">
+            <h3>On-site fit checks</h3>
+            <p>
+              If a part is hard to measure, ask about a visit in Rhode Island.
+              I’ll quote the visit before scheduling.
+            </p>
           </article>
         </div>
-        <a class="button primary" href="/quote" data-quote-placement="pricing">
-          Request a free quote
-        </a>
+        <div class="service-details">
+          <div>
+            <h3>What does your part need to do?</h3>
+            <ul class="material-guide">
+              <li>
+                <strong>PLA</strong>
+                for indoor models and early fit checks.
+              </li>
+              <li>
+                <strong>PETG</strong>
+                for practical parts such as organizers and brackets.
+              </li>
+              <li>
+                <strong>TPU</strong>
+                for flexible pieces such as grips and bumpers.
+              </li>
+              <li>
+                <strong>ABS or ASA by request.</strong>
+                Tell me about heat or outdoor exposure so I can check
+                suitability.
+              </li>
+            </ul>
+            <p>
+              Tell me where the part goes and how you’ll use it. I’ll recommend
+              a material and finish.
+            </p>
+          </div>
+          <div class="pickup-note">
+            <h3>Pickup &amp; shipping</h3>
+            <p>
+              Local pickup is available around Providence, Warwick, Cranston,
+              and nearby Rhode Island communities. Small orders can ship by
+              request.
+            </p>
+          </div>
+        </div>
         <div class="table-wrap">
           <h3 id="fit-heading">What 3D printing jobs are a good fit?</h3>
           <p class="direct-answer">
@@ -719,6 +739,138 @@
               </tr>
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <section class="section faq" aria-labelledby="faq-heading">
+        <div class="section-heading">
+          <h2 id="faq-heading">Common questions</h2>
+        </div>
+        <div class="faq-grid">
+          <details>
+            <summary>Do I need a 3D file?</summary>
+            <p>
+              No. A photo, broken part, sketch, rough measurement, or simple
+              description is plenty. STL, 3MF, and OBJ files are welcome if you
+              have them.
+              <a class="service-link" href="/print-your-file">
+                See how to send a model
+              </a>
+              .
+            </p>
+          </details>
+          <details>
+            <summary>What materials can you print?</summary>
+            <p>Usually PLA, PETG, or TPU. ABS/ASA by request.</p>
+          </details>
+          <details>
+            <summary>How much does a print cost?</summary>
+            <p>
+              Small simple prints are often $10–$25. Larger jobs get quoted.
+            </p>
+          </details>
+          <details>
+            <summary>Can you help if I only have an idea?</summary>
+            <p>Yes. Send the idea, rough dimensions, photos, or a sketch.</p>
+          </details>
+          <details>
+            <summary>Do you offer pickup or shipping?</summary>
+            <p>
+              Yes. Local pickup in Rhode Island. Small shipped orders by
+              request.
+            </p>
+          </details>
+          <details>
+            <summary>What projects are not a good fit?</summary>
+            <p>
+              I’ll say no to unsafe, restricted, or unsuitable prints, and I’ll
+              recommend another process when 3D printing is the wrong tool.
+            </p>
+          </details>
+          <details>
+            <summary>What will the surface look like?</summary>
+            <p>
+              Filament prints have visible layer lines. Thinner layers can make
+              curves look smoother and usually take longer. Tell me which
+              surface will be on display.
+            </p>
+          </details>
+          <details>
+            <summary>How do I know if the part will hold up?</summary>
+            <p>
+              Infill is the pattern inside a print. The outer walls, print
+              direction, and material also affect strength. Tell me what will
+              push, pull, or bend the part so I can assess it.
+            </p>
+          </details>
+          <details>
+            <summary>How long does a custom print take?</summary>
+            <p>
+              Timing depends on design work, print size, and quantity. I’ll
+              confirm an estimated ready date before you approve the quote and
+              discuss shipping time separately.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section about-local" aria-labelledby="about-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Local and practical</p>
+          <h2 id="about-heading">Hi, I’m Adam.</h2>
+          <p>
+            I’m Adam Robinson, the person reviewing each request and running the
+            prints. I like turning practical, annoying little problems into
+            useful printed parts: replacement parts, prototypes, brackets,
+            mounts, and small-batch gifts.
+          </p>
+        </div>
+        <div class="cards trust-cards">
+          <article class="card">
+            <h3>Straight answers</h3>
+            <p>
+              I’ll review the idea first and tell you if 3D printing is the
+              wrong tool for the job.
+            </p>
+          </article>
+          <article class="card">
+            <h3>No surprise costs</h3>
+            <p>
+              Price, timing, material, limitations, and pickup plan come before
+              printing.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Built for local pickup</h3>
+            <p>Rhode Island pickup, with small shipped orders by request.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="quote" class="section quote">
+        <div>
+          <p class="eyebrow">Start a conversation</p>
+          <h2>Tell me what you need made, replaced, or fixed.</h2>
+          <p>
+            Start with a plain description, photo, broken part, sketch, or file.
+            I’ll tell you whether it is a good fit for 3D printing and what we
+            need to do next.
+          </p>
+        </div>
+        <div class="quote-card">
+          <a
+            class="button primary full"
+            href="/quote"
+            data-quote-placement="footer">
+            Request a free quote
+          </a>
+          <p class="small-note">
+            No technical details required. The first look is free.
+          </p>
+          <p class="small-note disclaimer" data-nosnippet>
+            I’ll flag heat, load, food-contact, outdoor, or safety concerns
+            before accepting the job.
+          </p>
         </div>
       </section>
 
@@ -843,110 +995,6 @@
               <span>Print time-lapse</span>
             </figcaption>
           </figure>
-        </div>
-      </section>
-
-      <section class="section faq" aria-labelledby="faq-heading">
-        <div class="section-heading">
-          <h2 id="faq-heading">Common questions</h2>
-        </div>
-        <div class="faq-grid">
-          <details>
-            <summary>Do I need a 3D file?</summary>
-            <p>
-              No. A photo, broken part, sketch, rough measurement, or simple
-              description is plenty. STL, 3MF, and OBJ files are welcome if you
-              have them.
-            </p>
-          </details>
-          <details>
-            <summary>What materials can you print?</summary>
-            <p>Usually PLA, PETG, or TPU. ABS/ASA by request.</p>
-          </details>
-          <details>
-            <summary>How much does a print cost?</summary>
-            <p>
-              Small simple prints are often $10–$25. Larger jobs get quoted.
-            </p>
-          </details>
-          <details>
-            <summary>Can you help if I only have an idea?</summary>
-            <p>Yes. Send the idea, rough dimensions, photos, or a sketch.</p>
-          </details>
-          <details>
-            <summary>Do you offer pickup or shipping?</summary>
-            <p>
-              Yes. Local pickup in Rhode Island. Small shipped orders by
-              request.
-            </p>
-          </details>
-          <details>
-            <summary>What projects are not a good fit?</summary>
-            <p>
-              I’ll say no to unsafe, restricted, or unsuitable prints, and I’ll
-              recommend another process when 3D printing is the wrong tool.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section class="section about-local" aria-labelledby="about-heading">
-        <div class="section-heading">
-          <p class="eyebrow">Local and practical</p>
-          <h2 id="about-heading">Hi, I’m Adam.</h2>
-          <p>
-            I’m Adam Robinson, the person reviewing each request and running the
-            prints. I like turning practical, annoying little problems into
-            useful printed parts: replacement parts, prototypes, brackets,
-            mounts, and small-batch gifts.
-          </p>
-        </div>
-        <div class="cards trust-cards">
-          <article class="card">
-            <h3>Straight answers</h3>
-            <p>
-              I’ll review the idea first and tell you if 3D printing is the
-              wrong tool for the job.
-            </p>
-          </article>
-          <article class="card">
-            <h3>No surprise costs</h3>
-            <p>
-              Price, timing, material, limitations, and pickup plan come before
-              printing.
-            </p>
-          </article>
-          <article class="card">
-            <h3>Built for local pickup</h3>
-            <p>Rhode Island pickup, with small shipped orders by request.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="quote" class="section quote">
-        <div>
-          <p class="eyebrow">Start a conversation</p>
-          <h2>Tell me what you need made, replaced, or fixed.</h2>
-          <p>
-            Start with a plain description, photo, broken part, sketch, or file.
-            I’ll tell you whether it is a good fit for 3D printing and what we
-            need to do next.
-          </p>
-        </div>
-        <div class="quote-card">
-          <a
-            class="button primary full"
-            href="/quote"
-            data-quote-placement="footer">
-            Request a free quote
-          </a>
-          <p class="small-note">
-            No technical details required. The first look is free.
-          </p>
-          <p class="small-note disclaimer" data-nosnippet>
-            I’ll flag heat, load, food-contact, outdoor, or safety concerns
-            before accepting the job.
-          </p>
         </div>
       </section>
     </main>
