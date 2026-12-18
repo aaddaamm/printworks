@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://robinsonprintworks.com/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -53,5 +53,69 @@
   </url>
   <url>
     <loc>https://robinsonprintworks.com/print-your-file</loc>
+  </url>
+  <url>
+    <loc>https://robinsonprintworks.com/workshop</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-11-22-front.webp</image:loc>
+      <image:caption>Adam Robinson's self-sourced navy and teal Voron Trident 300</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-07-24-bare-frame.webp</image:loc>
+      <image:caption>Assembled black aluminum frame with precision alignment blocks and tools</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-07-31-early-assembly.webp</image:loc>
+      <image:caption>Early Trident assembly with stepper motors, rails and lead screws</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-08-22-electronics-layout.webp</image:loc>
+      <image:caption>Controller board, Raspberry Pi and power supplies mounted in the electronics bay</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-08-23-electronics-wiring.webp</image:loc>
+      <image:caption>Early wiring inside the Trident electronics bay</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-08-27-frame-assembly.webp</image:loc>
+      <image:caption>Early frame assembly with exposed wiring and installed motion hardware</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-09-15-motion-assembly.webp</image:loc>
+      <image:caption>Voron Trident motion and bed assembly during the build</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-09-21-wiring.webp</image:loc>
+      <image:caption>Toolhead wiring and cable routing during assembly</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-09-30-enclosure.webp</image:loc>
+      <image:caption>Voron Trident with front enclosure panels installed</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-10-20-printing.webp</image:loc>
+      <image:caption>Voron Trident printing a red part in the workshop</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-10-31-damaged-toolboard.webp</image:loc>
+      <image:caption>Damaged FYSETC toolhead board after the October 31 electrical incident</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-11-23-workshop.webp</image:loc>
+      <image:caption>Voron Trident 300 operating at Robinson PrintWorks</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-12-12-toolhead-rebuild.webp</image:loc>
+      <image:caption>Toolhead carriage and wiring during the December rebuild</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-12-13-calibration-cube.webp</image:loc>
+      <image:caption>Blue Voron calibration cube printed after the Cartographer replacement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-12-13-toolhead-detail.webp</image:loc>
+      <image:caption>Close-up of the navy and teal Stealthburner toolhead</image:caption>
+    </image:image>
   </url>
 </urlset>

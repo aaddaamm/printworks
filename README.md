@@ -4,11 +4,12 @@ A simple one-page website for a personal 3D printing service.
 
 ## Page templates
 
-Edit the source under `site/` for changes to the homepage, quote page, and service pages.
+Edit the source under `site/` for changes to the homepage, quote page, service pages, and workshop page.
 
 - `site/components/home/` contains each homepage section.
 - `site/index.template.html` defines the homepage layout.
 - `site/quote.template.html` holds the quote page and form.
+- `site/workshop.template.html` holds the Inside the Workshop build story and roadmap.
 - `site/components/head-assets.html` and `browser-scripts.html` hold the
   shared icon links, font preload, browser logger, and analytics setup.
 

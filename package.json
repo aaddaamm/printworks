@@ -10,7 +10,7 @@
     "serve": "python3 -m http.server 5173",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "npm run build:check && npx --yes html-validate index.html",
+    "check": "npm run build:check && npx --yes html-validate index.html workshop/index.html",
     "audit:static": "npm run build:check && node scripts/static-audit.mjs"
   },
   "dependencies": {

@@ -1,5 +1,5 @@
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { resolve, relative } from "node:path";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, resolve, relative } from "node:path";
 import { format, resolveConfig } from "prettier";
 
 const workspace = process.cwd();
@@ -10,6 +10,7 @@ const pages = [
   ["quote.template.html", "quote/index.html"],
   ["replacement-parts.template.html", "replacement-parts/index.html"],
   ["print-your-file.template.html", "print-your-file/index.html"],
+  ["workshop.template.html", "workshop/index.html"],
 ];
 
 function render(file, ancestry = []) {
@@ -52,6 +53,7 @@ for (const [templatePath, outputPath] of pages) {
       `${outputPath} is stale. Run npm run build and commit the result.`,
     );
   } else {
+    mkdirSync(dirname(output), { recursive: true });
     writeFileSync(output, rendered);
     process.stdout.write(`Built ${outputPath} from site components.\n`);
   }

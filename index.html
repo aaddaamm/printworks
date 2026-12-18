@@ -66,7 +66,7 @@
       as="font"
       type="font/woff2"
       crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261209-homepage-trim" />
+    <link rel="stylesheet" href="styles.css?v=20261217-workshop" />
     <script src="/logger.js?v=20260719"></script>
 
     <!-- Vercel Web Analytics -->
@@ -277,6 +277,7 @@
           <a href="#services">Services</a>
           <a href="#process">Process</a>
           <a href="#pricing-heading">Pricing</a>
+          <a href="/workshop">Workshop</a>
         </div>
         <a class="nav-cta" href="/quote" data-quote-placement="header">
           Request a free quote
@@ -789,6 +790,9 @@
             I’m Adam Robinson. I review every request and handle the printing
             and inspection myself.
           </p>
+          <a class="service-link" href="/workshop">
+            See how I built my own 3D printer
+          </a>
         </div>
       </section>
 
@@ -968,6 +972,7 @@
           <strong class="brand-name">Robinson PrintWorks</strong>
           <span>Custom 3D printing in Rhode Island</span>
           <span>Local pickup by arrangement</span>
+          <a href="/workshop">Inside the Workshop</a>
         </div>
         <div>
           <a href="tel:+15088280090">(508)&nbsp;828&#8209;0090</a>
@@ -1031,7 +1036,8 @@
       document.querySelectorAll(".js-email-text").forEach((node) => {
         node.textContent = `${node.dataset.user}@${node.dataset.domain}`;
       });
-
+    </script>
+    <script>
       const galleryTriggers = Array.from(
         document.querySelectorAll(".gallery-trigger"),
       );

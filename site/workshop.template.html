@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inside the Workshop | Voron Trident 300 | Robinson PrintWorks</title>
+    <meta
+      name="description"
+      content="Follow Adam Robinson's self-sourced Voron Trident 300 build, real workshop photos, ChatGPT-assisted engineering, lessons learned, and upgrade roadmap." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#061B33" />
+    <meta name="author" content="Adam Robinson" />
+    <link rel="canonical" href="https://robinsonprintworks.com/workshop" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Robinson PrintWorks" />
+    <meta property="og:url" content="https://robinsonprintworks.com/workshop" />
+    <meta
+      property="og:title"
+      content="Inside the Workshop: My Voron Trident 300" />
+    <meta
+      property="og:description"
+      content="How I built a 3D printer with ChatGPT and engineering know-how, from self-sourcing parts to working through failures and tuning the machine." />
+    <meta
+      property="og:image"
+      content="https://robinsonprintworks.com/images/workshop/trident-2026-11-22-front.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="960" />
+    <meta property="og:image:height" content="1280" />
+    <meta
+      property="og:image:alt"
+      content="Adam's self-sourced navy and teal Voron Trident 300 on his workbench" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Inside the Workshop: My Voron Trident 300" />
+    <meta
+      name="twitter:description"
+      content="A personal build log of my self-sourced 3D printer, tools, mistakes, and what I plan to upgrade next." />
+    <meta
+      name="twitter:image"
+      content="https://robinsonprintworks.com/images/workshop/trident-2026-11-22-front.webp" />
+    <meta
+      name="twitter:image:alt"
+      content="Adam's self-sourced navy and teal Voron Trident 300 on his workbench" />
+    <!-- include: components/head-assets.html -->
+    <link rel="stylesheet" href="/styles.css?v=20261217-workshop" />
+    <!-- include: components/browser-scripts.html -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Inside the Workshop: How I Built My Own Voron Trident 300 with ChatGPT",
+        "description": "Adam Robinson's self-sourced Voron Trident 300 build, workshop photos, engineering lessons, and upgrade roadmap.",
+        "mainEntityOfPage": "https://robinsonprintworks.com/workshop",
+        "image": "https://robinsonprintworks.com/images/workshop/trident-2026-11-22-front.webp",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-18",
+        "author": {
+          "@type": "Person",
+          "name": "Adam Robinson",
+          "url": "https://adamrobinson.tech/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Robinson PrintWorks",
+          "url": "https://robinsonprintworks.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://robinsonprintworks.com/logo-header.png"
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="home-page service-page workshop-page" id="top">
+    <!-- include: components/service-header.html -->
+    <main id="main-content">
+      <article aria-labelledby="workshop-heading">
+        <section class="hero workshop-hero">
+          <div class="hero-stage workshop-hero-stage">
+            <div>
+              <p class="eyebrow">Robinson PrintWorks · Build journal</p>
+              <h1 id="workshop-heading">Inside the Workshop</h1>
+              <p class="workshop-hero-subtitle">
+                Building my own Voron Trident 300 with ChatGPT and engineering
+                know-how.
+              </p>
+              <p class="hero-copy">
+                In June 2026, I started self-sourcing a printer with the hope of
+                saving money and learning how a 3D printer works from the inside
+                out. Six months later, I have a working machine, new skills, and
+                quite a few lessons learned.
+              </p>
+              <p class="workshop-byline">
+                Adam Robinson ·
+                <time datetime="2026-12-17">December 2026</time>
+              </p>
+              <div class="hero-actions">
+                <a class="button primary" href="#build-timeline">
+                  Explore the build timeline
+                </a>
+                <a class="hero-work-link" href="#roadmap">See the roadmap</a>
+              </div>
+            </div>
+            <figure class="gallery-item workshop-hero-photo">
+              <button
+                class="gallery-trigger"
+                type="button"
+                aria-label="Open photo: My assembled Voron Trident 300">
+                <img
+                  src="/images/workshop/trident-2026-11-22-front.webp"
+                  alt="My self-sourced navy and teal Voron Trident 300 assembled on the workbench"
+                  width="960"
+                  height="1280"
+                  fetchpriority="high" />
+                <span class="gallery-open-label" aria-hidden="true">View</span>
+              </button>
+              <figcaption>
+                My Trident 300 on the workbench, November 22, 2026.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <nav class="workshop-jump section" aria-label="On this page">
+          <a href="#why-i-built-it">Why I built it</a>
+          <a href="#build-timeline">Build timeline</a>
+          <a href="#tools-and-skills">Tools and skills</a>
+          <a href="#engineering-with-chatgpt">Engineering with ChatGPT</a>
+          <a href="#roadmap">Upgrade roadmap</a>
+        </nav>
+
+        <section
+          class="section workshop-intro"
+          id="why-i-built-it"
+          aria-labelledby="why-heading">
+          <div class="workshop-prose">
+            <h2 id="why-heading">Why build a printer from the ground up?</h2>
+            <p>
+              I’d already used commercially built 3D printers, but the Trident
+              was my first custom build. I wanted the freedom to repair, tune,
+              and upgrade it myself.
+            </p>
+            <p>
+              I approached it much like I approach software engineering. I broke
+              the project into smaller problems, worked through requirements,
+              and recorded decisions and test results. ChatGPT gave me the
+              courage to tackle unfamiliar mechanical and electrical work, ask
+              questions, and troubleshoot problems more confidently.
+            </p>
+          </div>
+          <dl class="workshop-specs">
+            <div>
+              <dt>Platform</dt>
+              <dd>Voron Trident 300</dd>
+            </div>
+            <div>
+              <dt>Build approach</dt>
+              <dd>Self-sourced</dd>
+            </div>
+            <div>
+              <dt>Printer software</dt>
+              <dd>Klipper + Mainsail</dd>
+            </div>
+            <div>
+              <dt>Build started</dt>
+              <dd>June 2026</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section
+          class="section workshop-section"
+          id="build-timeline"
+          aria-labelledby="timeline-heading">
+          <div class="section-heading">
+            <h2 id="timeline-heading">Build timeline</h2>
+            <p>
+              From sourcing parts to the first prints, electrical mistakes, and
+              the December rebuild. Each photo comes from the actual project.
+            </p>
+          </div>
+          <ol class="workshop-timeline">
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">June–August 2026</p>
+                <h3>Planning, sourcing, and building the frame</h3>
+                <p>
+                  After comparing the Voron 2.4 and Trident with ChatGPT, I
+                  chose the
+                  <a href="https://vorondesign.com/voron_trident">
+                    Trident 300
+                  </a>
+                  to suit my first custom build and the time I had available.
+                </p>
+                <p>
+                  I purchased an LDO frame kit from West3D, sourced the
+                  remaining hardware from several suppliers, and reused a
+                  Raspberry Pi 3B I already owned. GPT helped me turn the
+                  official bill of materials into a purchasing tracker and
+                  organize hundreds of small parts into labeled drawers.
+                </p>
+                <p>
+                  My August 16 tracker recorded
+                  <strong>$1,773.63</strong>
+                  in parts, tools, and build supplies. That was a snapshot
+                  midway through the build. Shipping, mistakes, and later
+                  upgrades added to the cost, while the tools and surplus
+                  hardware are useful for other projects.
+                </p>
+              </div>
+              <div class="workshop-photos">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: July 24 bare frame">
+                    <img
+                      src="/images/workshop/trident-2026-07-24-bare-frame.webp"
+                      alt="Black aluminum Trident frame on a workbench with alignment blocks, tools and fasteners"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>July 24 · The assembled frame</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: July 31 early assembly">
+                    <img
+                      src="/images/workshop/trident-2026-07-31-early-assembly.webp"
+                      alt="Open Trident frame with stepper motors, linear rails and lead screws installed"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>
+                    July 31 · Installing the motion hardware
+                  </figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">August 22–23, 2026</p>
+                <h3>Building the electronics bay</h3>
+                <p>
+                  I mounted the controller board, Raspberry Pi 3B, power
+                  supplies, and other electronics on the printer's base. The two
+                  photos show how the bay evolved from component placement to
+                  the initial wiring.
+                </p>
+                <p>
+                  Learning to make electrical connections and organize wires in
+                  such a small space was a project of its own. Later, the
+                  crowded electronics bay and intermittent Raspberry Pi power
+                  failures would give me even more troubleshooting experience.
+                </p>
+              </div>
+              <div class="workshop-photos">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: August 22 electronics layout">
+                    <img
+                      src="/images/workshop/trident-2026-08-22-electronics-layout.webp"
+                      alt="Controller board, Raspberry Pi, power supplies and relay mounted on rails before the electronics bay was wired"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>August 22 · Electronics mounted</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: August 23 electronics wiring">
+                    <img
+                      src="/images/workshop/trident-2026-08-23-electronics-wiring.webp"
+                      alt="Close-up of the Trident electronics bay with power supplies, relay, connectors and early wiring"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>August 23 · Wiring in progress</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">August–September 2026</p>
+                <h3>Mechanical assembly and alignment</h3>
+                <p>
+                  I learned to square the frame, align rails, work with belts,
+                  and check for gantry racking. Precision 1-2-3 blocks became
+                  part of my alignment toolkit.
+                </p>
+                <p>
+                  I also printed a bunch of structural parts ahead of schedule
+                  and ended up reprinting them because I had overlooked Voron’s
+                  print specifications. I learned to check the required
+                  material, wall count, infill, and layer height before
+                  committing hours of print time.
+                </p>
+              </div>
+              <div class="workshop-photos">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: August 27 frame assembly">
+                    <img
+                      src="/images/workshop/trident-2026-08-27-frame-assembly.webp"
+                      alt="Unfinished black aluminum frame with a print bed, gantry and exposed wiring"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>August 27 · Frame assembly</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: September 15 motion assembly">
+                    <img
+                      src="/images/workshop/trident-2026-09-15-motion-assembly.webp"
+                      alt="The Trident's linear motion assemblies and moving bed partially installed"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>September 15 · Motion assembly</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">September 2026</p>
+                <h3>Routing the toolhead wiring</h3>
+                <p>
+                  Building the wiring harness introduced me to soldering,
+                  crimping, heat-set inserts, ferrules, and continuity testing.
+                </p>
+                <p>
+                  Self-sourcing had left me with a few painful choices to
+                  revisit, including a drag chain with closed links that made it
+                  difficult to thread an intact harness.
+                </p>
+                <p>
+                  I’d also wired the chain using silicone-insulated wire. I
+                  later learned why the thinner, lower-friction PTFE-insulated
+                  wire described in
+                  <a
+                    href="https://docs.vorondesign.com/sourcing_faq.html#ptfe-or-silicone-wire">
+                    Voron’s sourcing FAQ
+                  </a>
+                  is better suited to the chain. Eventually I moved to an
+                  umbilical arrangement for the toolhead.
+                </p>
+              </div>
+              <div class="workshop-photos workshop-photos-single">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: September 21 wiring">
+                    <img
+                      src="/images/workshop/trident-2026-09-21-wiring.webp"
+                      alt="Toolhead assembly with loose wiring and cable management components"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>September 21 · Wiring the machine</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">September–October 2026</p>
+                <h3>From assembly to the first prints</h3>
+                <p>I installed the enclosure and got the printer running.</p>
+                <p>
+                  Getting the printer to produce a part felt great. The next
+                  challenge was getting it to do so consistently.
+                </p>
+              </div>
+              <div class="workshop-photos">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: September 30 enclosure">
+                    <img
+                      src="/images/workshop/trident-2026-09-30-enclosure.webp"
+                      alt="Assembled Trident with clear front enclosure panels and teal toolhead"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>September 30 · Enclosure installed</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: October 20 print">
+                    <img
+                      src="/images/workshop/trident-2026-10-20-printing.webp"
+                      alt="The Trident running with a red printed part on the build plate"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>October 20 · Running a print</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">
+                  <time datetime="2026-10-31">October 31, 2026</time>
+                </p>
+                <h3>Frying my first toolhead board</h3>
+                <p>
+                  While upgrading the toolhead, I accidentally wired the
+                  low-voltage FYSETC board to AC mains. When I powered it on, a
+                  large spark came from the board. I fried it, and my first
+                  Cartographer bed probe stopped being recognized afterward.
+                </p>
+                <p>
+                  GPT had advised proceeding before we had fully verified the
+                  power connections. I had relied on that advice. The incident
+                  taught me to put much more emphasis on physically checking the
+                  hardware and defining how I would verify a change before
+                  acting on it.
+                </p>
+                <p>
+                  I recovered with an Omron probe and a BTT SB2209 USB toolhead
+                  board, then worked through the configuration as I got the
+                  printer running again.
+                </p>
+              </div>
+              <div class="workshop-photos workshop-photos-single">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: Damaged FYSETC board">
+                    <img
+                      src="/images/workshop/trident-2026-10-31-damaged-toolboard.webp"
+                      alt="Close-up of discoloration on the FYSETC toolhead circuit board after the electrical incident"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>
+                    October 31 · The damaged toolhead board
+                  </figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">Fall 2026</p>
+                <h3>A place in the Voron Database</h3>
+                <p>
+                  One of the most satisfying parts of this project was seeing my
+                  Trident listed in the Voron Database. After months of
+                  sourcing, assembling, and troubleshooting an open-source
+                  design, I had a machine of my own represented in the
+                  community.
+                </p>
+                <p>
+                  I could look at the black frame and navy and teal parts and
+                  know how much work had gone into making it mine.
+                </p>
+              </div>
+              <div class="workshop-photos workshop-photos-single">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: November 23 workshop setup">
+                    <img
+                      src="/images/workshop/trident-2026-11-23-workshop.webp"
+                      alt="The finished navy and teal Trident operating in the Robinson PrintWorks workshop"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>
+                    November 23 · The Trident in its workshop
+                  </figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="workshop-milestone">
+              <div class="workshop-milestone-copy">
+                <p class="workshop-date">December 2026</p>
+                <h3>Recovering, calibrating, and commissioning</h3>
+                <p>
+                  The Raspberry Pi was suffering unexpected restarts during
+                  prints, with crowded electronics wiring and a spliced
+                  micro-USB power lead to work through. With GPT helping me
+                  review logs and isolate possible causes, I changed its power
+                  connection and installed a fresh microSD card.
+                </p>
+                <p>
+                  In December I completed an eight-and-a-half-hour print and
+                  recorded over 45 hours of continuous uptime without a reset.
+                </p>
+                <p>
+                  I installed a replacement USB Cartographer and Chariot
+                  X-carriage, resolved toolhead cable slack problems, balanced
+                  the belts, and tuned motion, heating and extrusion. By
+                  December 17 I had completed all five routine PLA trial jobs in
+                  my commissioning plan.
+                </p>
+              </div>
+              <div class="workshop-photos">
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: December 12 toolhead rebuild">
+                    <img
+                      src="/images/workshop/trident-2026-12-12-toolhead-rebuild.webp"
+                      alt="Exposed blue X-carriage with wiring during the toolhead rebuild"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>December 12 · Toolhead rebuild</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button
+                    class="gallery-trigger"
+                    type="button"
+                    aria-label="Open photo: December 13 calibration cube">
+                    <img
+                      src="/images/workshop/trident-2026-12-13-calibration-cube.webp"
+                      alt="Blue Voron calibration cube held in front of the printer after the rebuild"
+                      width="960"
+                      height="1280"
+                      loading="lazy" />
+                    <span class="gallery-open-label" aria-hidden="true">
+                      View
+                    </span>
+                  </button>
+                  <figcaption>December 13 · Calibration print</figcaption>
+                </figure>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section
+          class="section workshop-section"
+          id="tools-and-skills"
+          aria-labelledby="tools-heading">
+          <div class="section-heading">
+            <h2 id="tools-heading">Tools and skills I learned along the way</h2>
+            <p>
+              Working on a printer brought me into mechanical assembly and
+              electronics, two areas where I could expand beyond my background
+              in software engineering.
+            </p>
+          </div>
+          <div class="workshop-tools-layout">
+            <div class="workshop-prose">
+              <h3>Small details that make a difference</h3>
+              <p>
+                Precision 1-2-3 blocks are machined one-by-two-by-three-inch
+                references that help with alignment. I learned to use them with
+                a square and calipers, and how to detect and correct a racked
+                CoreXY gantry.
+              </p>
+              <p>
+                I even learned what a ferrule was, a small metal sleeve that
+                consolidates the strands at a wire end for a compatible
+                terminal. I practiced crimping individual connector pins and
+                soldering the contacts of my Z-axis endstop, then checked
+                continuity with a multimeter.
+              </p>
+              <p>
+                Voron’s structural-part print profile calls for 0.2 mm layers,
+                40% infill, four walls and five solid layers at the top and
+                bottom. Knowing the
+                <a href="https://docs.vorondesign.com/sourcing.html">
+                  recommended settings
+                </a>
+                and
+                <a href="https://docs.vorondesign.com/materials.html">
+                  material requirements
+                </a>
+                would have saved me considerable reprinting.
+              </p>
+            </div>
+            <div class="workshop-tool-list card">
+              <h3>What’s in my toolkit</h3>
+              <dl>
+                <div>
+                  <dt>Bondhus metric hex drivers</dt>
+                  <dd>Frame and hardware assembly</dd>
+                </div>
+                <div>
+                  <dt>Calipers, square and 1-2-3 blocks</dt>
+                  <dd>Measurements and alignment</dd>
+                </div>
+                <div>
+                  <dt>Mintion 90 W soldering iron and Stealth Press</dt>
+                  <dd>Soldering and heat-set inserts</dd>
+                </div>
+                <div>
+                  <dt>ENGINEER PA-09 crimpers</dt>
+                  <dd>Small harness connector pins</dd>
+                </div>
+                <div>
+                  <dt>Ferrule crimper and assortment</dt>
+                  <dd>Wire termination</dd>
+                </div>
+                <div>
+                  <dt>Multimeter</dt>
+                  <dd>Continuity and electrical diagnosis</dd>
+                </div>
+                <div>
+                  <dt>Akro-Mils and Craftsman organizers</dt>
+                  <dd>Fastener and connector inventory</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section workshop-section workshop-engineering"
+          id="engineering-with-chatgpt"
+          aria-labelledby="engineering-heading">
+          <div class="workshop-prose">
+            <h2 id="engineering-heading">
+              How ChatGPT changed the way I approached the build
+            </h2>
+            <p>
+              I was already comfortable solving software problems. Physical
+              troubleshooting was new territory. ChatGPT gave me the courage to
+              ask questions, work through unfamiliar concepts, and try things I
+              would have found intimidating at the start.
+            </p>
+            <p>
+              I used it to compare components, understand Voron’s manual, build
+              spreadsheets, review Klipper configuration files, interpret logs,
+              and plan tests. As the printer evolved, I often shared photos or
+              measurements to narrow down why a print failed or why a sensor
+              behaved unexpectedly.
+            </p>
+            <p>
+              I learned to keep working configurations backed up, record what I
+              changed, and use repeatable tests to decide whether a proposed fix
+              worked. My engineering experience helped me evaluate the
+              explanations. Physical inspection, measurements, and the actual
+              print results were the final checks.
+            </p>
+          </div>
+          <figure class="gallery-item workshop-detail-photo">
+            <button
+              class="gallery-trigger"
+              type="button"
+              aria-label="Open photo: Rebuilt Stealthburner toolhead detail">
+              <img
+                src="/images/workshop/trident-2026-12-13-toolhead-detail.webp"
+                alt="Detailed navy and teal Stealthburner toolhead beside the Trident's motion hardware"
+                width="960"
+                height="1280"
+                loading="lazy" />
+              <span class="gallery-open-label" aria-hidden="true">View</span>
+            </button>
+            <figcaption>
+              December 13 · A closer look at the rebuilt toolhead
+            </figcaption>
+          </figure>
+        </section>
+
+        <section
+          class="section workshop-section"
+          id="roadmap"
+          aria-labelledby="roadmap-heading">
+          <div class="section-heading">
+            <p class="eyebrow">
+              Updated
+              <time datetime="2026-12-17">December 17, 2026</time>
+            </p>
+            <h2 id="roadmap-heading">Where I am in the roadmap</h2>
+            <p>
+              The printer has a tested PLA baseline. I’m using each print to
+              learn what to refine next, with upgrades driven by the problems I
+              encounter.
+            </p>
+          </div>
+          <dl class="workshop-results">
+            <div>
+              <dt>Routine PLA trial</dt>
+              <dd>
+                5/5
+                <span>jobs completed</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Print-time improvement</dt>
+              <dd>
+                55 min
+                <span>faster than my earlier Trident benchmark</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Tall-print test</dt>
+              <dd>
+                122.8 mm
+                <span>completed with no XY layer shift</span>
+              </dd>
+            </div>
+          </dl>
+          <div class="workshop-roadmap">
+            <section
+              class="card roadmap-card roadmap-completed"
+              aria-labelledby="completed-heading">
+              <h3 id="completed-heading">Completed</h3>
+              <ul>
+                <li>Self-source and assemble the Trident 300</li>
+                <li>Install the enclosure, camera and display</li>
+                <li>Recover the toolhead and install the new Cartographer</li>
+                <li>Motion tuning and five routine PLA trial jobs</li>
+              </ul>
+            </section>
+            <section
+              class="card roadmap-card roadmap-current"
+              aria-labelledby="current-heading">
+              <h3 id="current-heading">In progress</h3>
+              <ul>
+                <li>Fine-tune individual PLA filament profiles</li>
+                <li>Improve supports, cooling and overhangs</li>
+              </ul>
+            </section>
+            <section
+              class="card roadmap-card"
+              aria-labelledby="planned-heading">
+              <h3 id="planned-heading">Planned</h3>
+              <ul>
+                <li>Qualify PETG printing</li>
+                <li>Complete chamber heating and filtration</li>
+                <li>Fit and test the selected 0.4 mm Bondtech CHT nozzle</li>
+              </ul>
+            </section>
+            <section class="card roadmap-card" aria-labelledby="future-heading">
+              <h3 id="future-heading">Future upgrades</h3>
+              <ul>
+                <li>Explore the Voron DownDraft toolhead</li>
+                <li>Work toward a Bondtech INDX multi-tool system</li>
+              </ul>
+            </section>
+          </div>
+          <p class="workshop-roadmap-note">
+            My comparison against the Bambu Lab P1S showed progress in print
+            speed and surface quality, with more work to do on cooling and
+            support removal.
+          </p>
+        </section>
+
+        <section
+          class="section workshop-section workshop-cta"
+          aria-labelledby="workshop-cta-heading">
+          <div class="workshop-prose">
+            <h2 id="workshop-cta-heading">From my workbench to your project</h2>
+            <p>
+              Building the Trident gave me a much deeper understanding of the
+              machines and materials I work with at Robinson PrintWorks. I’m
+              excited to keep learning and use that experience to help people
+              make useful things.
+            </p>
+          </div>
+          <div class="workshop-cta-actions">
+            <a class="button primary" href="/quote">Request a free quote</a>
+            <a class="service-link" href="/#gallery">See recent prints</a>
+          </div>
+        </section>
+      </article>
+    </main>
+    <!-- include: components/gallery-dialog.html -->
+    <!-- include: components/service-footer.html -->
+    <!-- include: components/gallery-scripts.html -->
+  </body>
+</html>

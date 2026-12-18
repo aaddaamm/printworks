@@ -9,6 +9,7 @@
 
 - [Replacement parts](https://robinsonprintworks.com/replacement-parts) — What to send for a replacement and an installed nozzle example.
 - [Print your file](https://robinsonprintworks.com/print-your-file) — STL, 3MF, and OBJ quote instructions.
+- [Inside the Workshop](https://robinsonprintworks.com/workshop) — Adam’s self-sourced Voron Trident 300 build, ChatGPT-assisted engineering, workshop photos, lessons learned, and upgrade roadmap.
 
 ## Services
 - Custom 3D printing in Rhode Island

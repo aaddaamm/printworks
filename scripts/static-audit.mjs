@@ -11,6 +11,7 @@ const requiredFiles = [
   "apple-touch-icon.png",
   "og-image.jpg",
   "llms.txt",
+  "workshop/index.html",
 ];
 
 const failures = [];
@@ -30,6 +31,9 @@ for (const file of requiredFiles) {
 const html = existsSync("index.html") ? read("index.html") : "";
 const quoteHtml = existsSync("quote/index.html")
   ? read("quote/index.html")
+  : "";
+const workshopHtml = existsSync("workshop/index.html")
+  ? read("workshop/index.html")
   : "";
 const css = existsSync("styles.css") ? read("styles.css") : "";
 const robots = existsSync("robots.txt") ? read("robots.txt") : "";
@@ -261,20 +265,48 @@ if (!new RegExp(`<loc>${quoteUrl}</loc>`, "i").test(sitemap)) {
   fail("sitemap.xml must include the non-redirecting quote URL.");
 }
 
-const pageImages = new Set(
-  [
-    ...html.matchAll(
-      /<img\b[^>]*\bsrc=["']([^"']*\/images\/gallery\/[^"']+)["']/gi,
+const productionOrigin = "https://robinsonprintworks.com";
+const sitemapEntries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/gi)].map(
+  (match) => match[1],
+);
+
+for (const [pageHtml, path, imageDirectory] of [
+  [html, "/", "gallery"],
+  [workshopHtml, "/workshop", "workshop"],
+]) {
+  const url = `${productionOrigin}${path}`;
+  const entry = sitemapEntries.find((entry) =>
+    entry.includes(`<loc>${url}</loc>`),
+  );
+  if (!entry) {
+    fail(`Sitemap must include ${url}.`);
+    continue;
+  }
+
+  const pageImages = new Set(
+    [...pageHtml.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)]
+      .map((match) => match[1])
+      .filter((src) => src.startsWith(`/images/${imageDirectory}/`))
+      .map((src) => `${productionOrigin}${src}`),
+  );
+  const sitemapImages = new Set(
+    [...entry.matchAll(/<image:loc>([^<]+)<\/image:loc>/gi)].map(
+      (match) => match[1],
     ),
-  ].map((match) => `https://robinsonprintworks.com${match[1]}`),
-);
-const sitemapImages = new Set(
-  [...sitemap.matchAll(/<image:loc>([^<]+)<\/image:loc>/gi)].map(
-    (match) => match[1],
-  ),
-);
-for (const imageUrl of pageImages.symmetricDifference(sitemapImages)) {
-  fail(`Image sitemap must match gallery image URLs; mismatch: ${imageUrl}`);
+  );
+
+  for (const imageUrl of pageImages.symmetricDifference(sitemapImages)) {
+    fail(
+      `Image sitemap for ${url} must match page images; mismatch: ${imageUrl}`,
+    );
+  }
+}
+
+if (!workshopHtml.includes('href="https://robinsonprintworks.com/workshop"')) {
+  fail("Workshop must include its canonical URL.");
+}
+if (countMatches(workshopHtml, /<h1\b[\s\S]*?<\/h1>/gi) !== 1) {
+  fail("Workshop must include exactly one h1 heading.");
 }
 
 for (const message of warnings) {
