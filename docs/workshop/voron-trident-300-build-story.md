@@ -16,6 +16,8 @@ Six months later, my printer is a working Voron Trident 300. Getting there invol
 
 I initially considered a Voron 2.4. After spending time with GPT comparing the options, I settled on the [Voron Trident](https://vorondesign.com/voron_trident) with a 300 mm build size. I wanted a substantial CoreXY printer without taking on more complexity than I could manage around work and family commitments.
 
+The Voron Trident is the printer model. I use “Trident 300” as shorthand for its 300 × 300 mm bed size (X and Y). The [standard Trident configurations](https://docs.vorondesign.com/hardware.html) offer 250 × 250, 300 × 300, or 350 × 350 mm beds, all with a nominal Z height of 250 mm.
+
 Voron is an open-source printer platform, which gave me the opportunity to source components and assemble the machine in stages. I bought an LDO frame kit from West3D and sourced the rest of the build from a combination of specialist suppliers, Amazon, and parts I already owned. I was able to reuse my Raspberry Pi 3B as the computer running the printer.
 
 One of my first uses for GPT was building a spreadsheet from Voron’s official bill of materials (BOM). I used it to track quantities, which parts I already had, what I ordered, what arrived, and what each component cost. As I worked through the manual, the spreadsheet also helped me organize hundreds of fasteners and other small parts into labeled drawers.
