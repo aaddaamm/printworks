@@ -1641,6 +1641,48 @@ tr:last-child td {
   justify-self: end;
 }
 
+.workshop-tracker-photo {
+  grid-column: 1 / -1;
+}
+
+.workshop-page .workshop-tracker-photo .gallery-trigger img {
+  aspect-ratio: auto;
+}
+
+.workshop-tracker-photo figcaption a,
+.workshop-vendor-list a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.workshop-vendor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 20px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workshop-vendor-list li {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.workshop-vendor-list a {
+  width: fit-content;
+  font-weight: 700;
+}
+
+.workshop-vendor-list span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .workshop-tool-list dl {
   margin: 0;
 }

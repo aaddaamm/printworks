@@ -20,6 +20,10 @@ Voron is an open-source printer platform, which gave me the opportunity to sourc
 
 One of my first uses for GPT was building a spreadsheet from Voron’s official bill of materials (BOM). I used it to track quantities, which parts I already had, what I ordered, what arrived, and what each component cost. As I worked through the manual, the spreadsheet also helped me organize hundreds of fasteners and other small parts into labeled drawers.
 
+![Excerpt from my AI-generated purchasing tracker showing parts, quantities, purchase status, suppliers and actual costs](../../images/workshop/trident-2026-08-16-purchasing-tracker.webp)
+
+*August 16. A selected view of the purchasing spreadsheet I generated with ChatGPT.*
+
 I went into this hoping to save money. By August 16, my tracker recorded **$1,773.63** in parts, tools, and build supplies. That was a snapshot partway through the project, and the later replacement hardware and upgrades added to the cost. Buying everything individually also meant paying for extra hardware, shipping, and some parts I bought incorrectly. The tools and spare components are now useful for other projects too.
 
 ![The assembled black aluminum frame on a workbench with 1-2-3 blocks, tools, and fasteners](../../images/workshop/trident-2026-07-24-bare-frame.webp)
@@ -50,13 +54,29 @@ I learned how to square an aluminum extrusion frame, align linear rails, tension
 
 One of the new concepts was gantry racking. On a CoreXY printer, the crossbar can sit out of square with the frame. I learned to check that alignment and adjust the mechanical assembly. The printer’s precision depends on getting the physical geometry right before any software calibration takes place.
 
-I also printed a bunch of the Trident’s parts ahead of time. That seemed like a good way to prepare while I waited for hardware orders. Unfortunately, I had overlooked Voron’s printing specifications, so I had to print those parts again.
+I printed the Trident’s parts in **[iSANMATE Navy Blue ASA](https://www.amazon.com/dp/B0FQJ6KZVX)** as the primary color, with **[Ambrosia Quadra Teal ASA](https://ambrosiafilament.com/products/ambrosia-asa-filament-of-the-gods-1kg-bambu-ams-friendly-cardboard-spools-premium-3d-printing-filament-house-asa?variant=49038212202810)** for the accents. I also printed a bunch of parts ahead of time. That seemed like a good way to prepare while I waited for hardware orders. Unfortunately, I had overlooked Voron’s printing specifications, so I had to print those parts again.
 
 For structural parts, Voron recommends a 0.2 mm layer height, 40% infill, four walls, and five solid layers at the top and bottom. ABS and ASA are suitable for the heat and loads inside the machine. I learned to check these requirements before I committed hours of printer time. [Voron print specifications](https://docs.vorondesign.com/sourcing.html) · [Material guide](https://docs.vorondesign.com/materials.html)
 
 ![The Trident’s linear-motion hardware, moving bed and partially assembled enclosure](../../images/workshop/trident-2026-09-15-motion-assembly.webp)
 
 *September 15. Mechanical assembly and wiring were progressing in parallel.*
+
+## The vendors and community behind my build
+
+One of the things I really appreciated about self-sourcing was how friendly and helpful the vendors were throughout the build. Whenever I had an issue with an order, it was corrected right away. Their support made a complicated first build much more approachable.
+
+The [Voron Discord community](https://discord.gg/voron) was another incredibly helpful resource. It’s a very active group of builders, and I could learn from others, ask questions, and get help as the build progressed.
+
+- [West3D](https://west3d.com/) — LDO frame kit, motion hardware and enclosure panels
+- [KB-3D](https://kb-3d.com/store/) — build plate, bed heater, stepper motors and power supplies
+- [DFH](https://dfh.fm/) — controller, stepper drivers, fans and other electronics
+- [Fabreeko](https://www.fabreeko.com/) — linear rails for the gantry and Z-axis motion
+- [MatterHackers](https://www.matterhackers.com/) — E3D V6 hotend kit
+- [DigiKey](https://www.digikey.com/en/) — filtered power inlet and electrical components
+- [Adafruit](https://www.adafruit.com/) — NeoPixel RGBW LEDs for the toolhead
+- [Cartographer3D](https://cartographer3d.com/) — Cartographer V4.2 bed probe for the December rebuild
+- [Amazon](https://www.amazon.com/) — fasteners, wiring, connectors and assorted supplies
 
 ## The tools I added to my workshop
 

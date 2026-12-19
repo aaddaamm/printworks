@@ -44,7 +44,7 @@
       name="twitter:image:alt"
       content="Adam's self-sourced navy and teal Voron Trident 300 on his workbench" />
     <!-- include: components/head-assets.html -->
-    <link rel="stylesheet" href="/styles.css?v=20261217-workshop" />
+    <link rel="stylesheet" href="/styles.css?v=20261219-workshop" />
     <!-- include: components/browser-scripts.html -->
     <script type="application/ld+json">
       {
@@ -55,7 +55,7 @@
         "mainEntityOfPage": "https://robinsonprintworks.com/workshop",
         "image": "https://robinsonprintworks.com/images/workshop/trident-2026-11-22-front.webp",
         "datePublished": "2026-12-17",
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-19",
         "author": {
           "@type": "Person",
           "name": "Adam Robinson",
@@ -126,6 +126,7 @@
         <nav class="workshop-jump section" aria-label="On this page">
           <a href="#why-i-built-it">Why I built it</a>
           <a href="#build-timeline">Build timeline</a>
+          <a href="#vendors">Vendors and community</a>
           <a href="#tools-and-skills">Tools and skills</a>
           <a href="#engineering-with-chatgpt">Engineering with ChatGPT</a>
           <a href="#roadmap">Upgrade roadmap</a>
@@ -178,7 +179,8 @@
             <h2 id="timeline-heading">Build timeline</h2>
             <p>
               From sourcing parts to the first prints, electrical mistakes, and
-              the December rebuild. Each photo comes from the actual project.
+              the December rebuild. The photos and purchasing spreadsheet come
+              from the actual project.
             </p>
           </div>
           <ol class="workshop-timeline">
@@ -197,9 +199,12 @@
                 <p>
                   I purchased an LDO frame kit from West3D, sourced the
                   remaining hardware from several suppliers, and reused a
-                  Raspberry Pi 3B I already owned. GPT helped me turn the
-                  official bill of materials into a purchasing tracker and
-                  organize hundreds of small parts into labeled drawers.
+                  Raspberry Pi 3B I already owned. I used ChatGPT to generate a
+                  purchasing spreadsheet from Voron’s official bill of
+                  materials, tracking quantities, suppliers, purchase and
+                  receipt status, costs, and parts I already owned. It also
+                  helped me organize hundreds of small parts into labeled
+                  drawers.
                 </p>
                 <p>
                   My August 16 tracker recorded
@@ -248,6 +253,32 @@
                   </figcaption>
                 </figure>
               </div>
+              <figure class="gallery-item workshop-tracker-photo">
+                <button
+                  class="gallery-trigger"
+                  type="button"
+                  aria-label="Enlarge the AI-generated purchasing spreadsheet">
+                  <img
+                    src="/images/workshop/trident-2026-08-16-purchasing-tracker.webp"
+                    alt="Excerpt from the ChatGPT-generated Trident parts tracker showing motion and electronics components, quantities, purchase status, vendors and actual costs as of August 16"
+                    width="1925"
+                    height="882"
+                    loading="lazy" />
+                  <span class="gallery-open-label" aria-hidden="true">
+                    View
+                  </span>
+                </button>
+                <figcaption>
+                  <strong>
+                    August 16 · My AI-generated purchasing spreadsheet
+                  </strong>
+                  ·
+                  <a
+                    href="/images/workshop/trident-2026-08-16-purchasing-tracker.webp">
+                    Open full-size image
+                  </a>
+                </figcaption>
+              </figure>
             </li>
             <li class="workshop-milestone">
               <div class="workshop-milestone-copy">
@@ -311,6 +342,22 @@
                   I learned to square the frame, align rails, work with belts,
                   and check for gantry racking. Precision 1-2-3 blocks became
                   part of my alignment toolkit.
+                </p>
+                <p>
+                  I printed the Trident’s parts in
+                  <strong>
+                    <a href="https://www.amazon.com/dp/B0FQJ6KZVX">
+                      iSANMATE Navy Blue ASA
+                    </a>
+                  </strong>
+                  as the primary color, with
+                  <strong>
+                    <a
+                      href="https://ambrosiafilament.com/products/ambrosia-asa-filament-of-the-gods-1kg-bambu-ams-friendly-cardboard-spools-premium-3d-printing-filament-house-asa?variant=49038212202810">
+                      Ambrosia Quadra Teal ASA
+                    </a>
+                  </strong>
+                  for the accents.
                 </p>
                 <p>
                   I also printed a bunch of structural parts ahead of schedule
@@ -595,6 +642,73 @@
               </div>
             </li>
           </ol>
+        </section>
+
+        <section
+          class="section workshop-section"
+          id="vendors"
+          aria-labelledby="vendors-heading">
+          <div class="section-heading">
+            <h2 id="vendors-heading">
+              The vendors and community behind my build
+            </h2>
+            <p>
+              One of the things I really appreciated about self-sourcing was how
+              friendly and helpful the vendors were throughout the build.
+              Whenever I had an issue with an order, it was corrected right
+              away. Their support made a complicated first build much more
+              approachable.
+            </p>
+            <p class="workshop-prose">
+              The
+              <a href="https://discord.gg/voron">Voron Discord community</a>
+              was another incredibly helpful resource. It’s a very active group
+              of builders, and I could learn from others, ask questions, and get
+              help as the build progressed.
+            </p>
+          </div>
+          <ul class="workshop-vendor-list">
+            <li>
+              <a href="https://west3d.com/">West3D</a>
+              <span>LDO frame kit, motion hardware and enclosure panels</span>
+            </li>
+            <li>
+              <a href="https://kb-3d.com/store/">KB-3D</a>
+              <span>
+                Build plate, bed heater, stepper motors and power supplies
+              </span>
+            </li>
+            <li>
+              <a href="https://dfh.fm/">DFH</a>
+              <span>
+                Controller, stepper drivers, fans and other electronics
+              </span>
+            </li>
+            <li>
+              <a href="https://www.fabreeko.com/">Fabreeko</a>
+              <span>Linear rails for the gantry and Z-axis motion</span>
+            </li>
+            <li>
+              <a href="https://www.matterhackers.com/">MatterHackers</a>
+              <span>E3D V6 hotend kit</span>
+            </li>
+            <li>
+              <a href="https://www.digikey.com/en/">DigiKey</a>
+              <span>Filtered power inlet and electrical components</span>
+            </li>
+            <li>
+              <a href="https://www.adafruit.com/">Adafruit</a>
+              <span>NeoPixel RGBW LEDs for the toolhead</span>
+            </li>
+            <li>
+              <a href="https://cartographer3d.com/">Cartographer3D</a>
+              <span>Cartographer V4.2 bed probe for the December rebuild</span>
+            </li>
+            <li>
+              <a href="https://www.amazon.com/">Amazon</a>
+              <span>Fasteners, wiring, connectors and assorted supplies</span>
+            </li>
+          </ul>
         </section>
 
         <section

@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://robinsonprintworks.com/workshop</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
       <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-11-22-front.webp</image:loc>
       <image:caption>Adam Robinson's self-sourced navy and teal Voron Trident 300</image:caption>
@@ -68,6 +68,10 @@
     <image:image>
       <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-07-31-early-assembly.webp</image:loc>
       <image:caption>Early Trident assembly with stepper motors, rails and lead screws</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-08-16-purchasing-tracker.webp</image:loc>
+      <image:caption>Excerpt from the AI-generated Voron Trident purchasing spreadsheet showing quantities, vendors, status and actual costs</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-08-22-electronics-layout.webp</image:loc>
