@@ -159,6 +159,10 @@ One of the most satisfying moments of the build was seeing my printer listed in 
 
 Having my own Trident represented in that community meant a lot to me. I could look at that black frame with its navy and teal parts and know how much work had gone into making it mine. The photos I took for the database were a chance to step back and appreciate how far the project had come.
 
+![A white Voron calibration cube on the textured Trident build plate](../../images/workshop/trident-2026-11-21-calibration-cube.webp)
+
+*November 21. One of my motion and print speed calibration tests.*
+
 ![The assembled navy and teal Trident running in my workshop, with an object on its build plate](../../images/workshop/trident-2026-11-23-workshop.webp)
 
 *November 23. The Trident at home in the Robinson PrintWorks workshop.*
@@ -172,10 +176,6 @@ Having my own Trident represented in that community meant a lot to me. I could l
 As of December 17, 2026, I completed the first five routine PLA trial prints in my commissioning plan. Getting here required measuring and equalizing belt tension, tuning motion compensation, refining the startup sequence, calibrating the replacement Cartographer, and testing heat control and filament settings.
 
 I also compared the Trident against my Bambu Lab P1S using the same complex figure. The tuned Trident cut its own previous print time by 55 minutes, and I completed a separate 122.8 mm tall print with no horizontal layer shift. There is still room to improve cooling, supports, overhangs, and material-specific profiles. I now have a solid baseline for that work.
-
-![A blue Voron calibration cube held in front of the printer after the December toolhead rebuild](../../images/workshop/trident-2026-12-13-calibration-cube.webp)
-
-*December 13. A completed calibration cube following the Cartographer installation.*
 
 As I learned more about the printer, I also started to understand which upgrades I actually wanted. The camera, cable routing, bed probe, and display grew out of challenges I encountered while building and using the machine. I’m now using the results of my own prints to guide decisions about cooling, extrusion, and a potential multi-tool upgrade.
 
