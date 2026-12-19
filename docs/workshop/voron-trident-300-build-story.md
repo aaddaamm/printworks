@@ -127,7 +127,7 @@ By October, the Trident was printing, and I had a new challenge in front of me. 
 
 ## The moment I destroyed my first Cartographer probe
 
-On October 31, I was working on an upgrade involving a FYSETC toolhead board and my first Cartographer probe. The Cartographer measures the distance to the build plate for positioning and bed mapping. I accidentally wired the low-voltage toolhead board to AC mains power. When I turned the printer on, I saw a large spark from the board.
+On October 31, I was working on an upgrade involving a FYSETC toolhead board and my first Cartographer probe. The Cartographer measures the distance to the build plate for positioning and bed mapping. I saw an open connection point and thought I was being clever by using it to power the low-voltage FYSETC board. I accidentally connected it to AC mains. When I turned the printer on, I saw a large spark from the board.
 
 ![Discoloration on the FYSETC toolhead board after the electrical incident](../../images/workshop/trident-2026-10-31-damaged-toolboard.webp)
 
@@ -135,7 +135,7 @@ On October 31, I was working on an upgrade involving a FYSETC toolhead board and
 
 I had fried the FYSETC board. My first Cartographer also stopped being recognized by the computers I tested it with, and I considered the probe destroyed. That one wiring mistake cost me two pieces of hardware and sent me back into troubleshooting and rebuilding the toolhead.
 
-The incident changed the way I used GPT during the build. We had proceeded to power-up before the wiring and supply connections were fully verified. The advice to proceed had been premature, and I had relied on it. Afterward, I put more emphasis on checking the physical hardware, confirming the evidence, and making sure a proposed change had a clear verification step.
+I had made an assumption about the connection without checking it. The incident taught me to put much more emphasis on physically checking the hardware and verifying the power connections before turning the printer on.
 
 I had to return to a working configuration with an Omron probe, replace the failed toolhead board with a BTT SB2209 USB board, and rebuild parts of the toolhead configuration. In December, I installed another Cartographer, this time alongside a new Chariot X-carriage.
 
