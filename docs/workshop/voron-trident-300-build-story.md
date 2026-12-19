@@ -189,15 +189,15 @@ As the printer became more reliable, I started using more demanding models to re
 
 ### Wolf archer – before and after flow ratio tuning
 
-I printed the same wolf archer before and after tuning the filament flow ratio to evaluate surface finish and detail around the bow and armor. Both photographs show the prints after I removed the supports.
+I printed the same wolf archer in Elegoo PLA+ before and after tuning the filament flow ratio. For the second print, I also used finer layers, slower wall speeds, a lower bed temperature, and a smaller support gap. Both photographs show the prints after I removed the supports.
 
 ![Gray wolf archer after support removal, before flow ratio tuning](../../images/workshop/trident-2026-12-17-wolf-archer-before-tuning.webp)
 
-*December 17. Before flow ratio tuning.*
+*December 17. Before flow ratio tuning, at 0.96 flow and 0.16 mm layers.*
 
 ![Gray wolf archer after support removal and flow ratio tuning](../../images/workshop/trident-2026-12-18-wolf-archer-after-tuning.webp)
 
-*December 18. After flow ratio tuning.*
+*December 18. After flow ratio tuning, at 0.91 flow and 0.10 mm layers.*
 
 ## Where I am in the roadmap
 
