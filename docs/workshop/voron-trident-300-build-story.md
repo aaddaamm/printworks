@@ -155,7 +155,7 @@ I kept notes, backed up working configurations, and compared one change at a tim
 
 ## Getting my printer into the Voron Database
 
-One of the most satisfying moments of the build was seeing my printer listed in the Voron Database. I had spent months planning, sourcing, printing, assembling, and troubleshooting a design that people around the world had built and shared.
+One of the most satisfying moments of the build was seeing my printer listed in the [Voron Database (entry #985)](https://www.vorondb.com/printer/985). I had spent months planning, sourcing, printing, assembling, and troubleshooting a design that people around the world had built and shared.
 
 Having my own Trident represented in that community meant a lot to me. I could look at that black frame with its navy and teal parts and know how much work had gone into making it mine. The photos I took for the database were a chance to step back and appreciate how far the project had come.
 
