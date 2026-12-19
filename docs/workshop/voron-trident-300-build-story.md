@@ -167,6 +167,26 @@ Having my own Trident represented in that community meant a lot to me. I could l
 
 *November 23. The Trident at home in the Robinson PrintWorks workshop.*
 
+## What I’ve printed on the Trident
+
+As the printer became more reliable, I started using more demanding models to refine surface finish, support removal, and print speed. Here are a few of the actual prints from those tests.
+
+![Blue Bloodborne Hunter figure after support removal](../../images/workshop/trident-2026-12-16-hunter.webp)
+
+*December 16. Bloodborne Hunter, printed at 0.16 mm layers in SUNLU PLA+.*
+
+![Blue Arale figure component showing the layer lines](../../images/workshop/trident-2026-12-16-arale-tall-print.webp)
+
+*December 16. Arale figure component, 122.8 mm tall with no XY layer shift.*
+
+![Light-colored archer miniature on the Trident build plate with tree supports attached](../../images/workshop/trident-2026-12-17-tabletop-archer.webp)
+
+*December 17. Tabletop archer miniature before removing the tree supports.*
+
+![Matte blue parts organizer bin section on the Trident build plate](../../images/workshop/trident-2026-12-06-matte-bin.webp)
+
+*December 6. A 20 mm test section of a parts organizer bin in matte PLA.*
+
 ## Where I am in the roadmap
 
 ![The exposed toolhead carriage during the December rebuild, with its blue printed bracket and wiring](../../images/workshop/trident-2026-12-12-toolhead-rebuild.webp)

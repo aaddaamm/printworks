@@ -1683,6 +1683,17 @@ tr:last-child td {
   font-size: 0.9rem;
 }
 
+.workshop-model-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.workshop-model-grid figcaption strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--text);
+  font-weight: 700;
+}
+
 .workshop-tool-list dl {
   margin: 0;
 }
@@ -1807,6 +1818,10 @@ tr:last-child td {
 }
 
 @media (max-width: 860px) {
+  .workshop-model-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .workshop-intro,
   .workshop-milestone,
   .workshop-tools-layout,
