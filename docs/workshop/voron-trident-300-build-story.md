@@ -179,13 +179,25 @@ As the printer became more reliable, I started using more demanding models to re
 
 *December 16. Arale figure component, 122.8 mm tall with no XY layer shift.*
 
-![Light-colored archer miniature on the Trident build plate with tree supports attached](../../images/workshop/trident-2026-12-17-tabletop-archer.webp)
+![Wolf archer miniature on the Trident build plate with tree supports attached](../../images/workshop/trident-2026-12-17-tabletop-archer.webp)
 
-*December 17. Tabletop archer miniature before removing the tree supports.*
+*December 17. Wolf archer miniature before removing the tree supports.*
 
 ![Matte blue parts organizer bin section on the Trident build plate](../../images/workshop/trident-2026-12-06-matte-bin.webp)
 
 *December 6. A 20 mm test section of a parts organizer bin in matte PLA.*
+
+### Wolf archer – before and after flow ratio tuning
+
+I printed the same wolf archer before and after tuning the filament flow ratio to evaluate surface finish and detail around the bow and armor. Both photographs show the prints after I removed the supports.
+
+![Gray wolf archer after support removal, before flow ratio tuning](../../images/workshop/trident-2026-12-17-wolf-archer-before-tuning.webp)
+
+*December 17. Before flow ratio tuning.*
+
+![Gray wolf archer after support removal and flow ratio tuning](../../images/workshop/trident-2026-12-18-wolf-archer-after-tuning.webp)
+
+*December 18. After flow ratio tuning.*
 
 ## Where I am in the roadmap
 

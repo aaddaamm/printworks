@@ -137,5 +137,13 @@
       <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-12-06-matte-bin.webp</image:loc>
       <image:caption>Matte PLA parts organizer bin test section printed on the Trident</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-12-17-wolf-archer-before-tuning.webp</image:loc>
+      <image:caption>Gray wolf archer printed on the Trident before flow ratio tuning, after support removal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://robinsonprintworks.com/images/workshop/trident-2026-12-18-wolf-archer-after-tuning.webp</image:loc>
+      <image:caption>Gray wolf archer printed on the Trident after flow ratio tuning and support removal</image:caption>
+    </image:image>
   </url>
 </urlset>

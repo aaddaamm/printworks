@@ -1687,11 +1687,25 @@ tr:last-child td {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
-.workshop-model-grid figcaption strong {
+.workshop-model-grid figcaption strong,
+.workshop-comparison-grid figcaption strong {
   display: block;
   margin-bottom: 3px;
   color: var(--text);
   font-weight: 700;
+}
+
+.workshop-model-comparison {
+  margin-top: clamp(28px, 4vw, 48px);
+}
+
+.workshop-model-comparison p {
+  max-width: 68ch;
+}
+
+.workshop-comparison-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 820px;
 }
 
 .workshop-tool-list dl {
